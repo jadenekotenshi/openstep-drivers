@@ -1,0 +1,15 @@
+"Title" = "SBus USB 2.0";
+"Driver Name" = "SunEhci";
+"Family" = "SCSI";
+"Instance" = "0";
+"Prom Name" = "usb";
+"Location" = "";
+"IRQ Levels" = "0x37";
+"Valid IRQ Levels" = "0x37";
+"Share IRQ Levels" = "YES";
+"Boot Driver" = "No";
+"Version" = "1.0";
+"Bus Type" = "SPARC";
+"Server Name" = "SunEhci";
+"Character Major" = "31";
+"Empty Drives" = "0";
