@@ -45,10 +45,9 @@ as it is plugged in. The start takes longer, because the system waits for each e
 ## Mouse
 
 It works beside the Sun mouse, and can be plugged in at any time. The wheel is read from
-`/dev/wheel`, in the format of the WheelMouse project, whose WheelMouse.app scrolls with it.
-That runs on NEXTSTEP 3.3 for SPARC. For OPENSTEP 4.2 on SPARC there is no such app yet: the
-mouse moves and clicks, and the wheel can be read, but nothing scrolls. Do not install
-WheelMouse's own SunWheelMouse driver as well: both want `/dev/wheel`.
+`/dev/wheel`, in the format of the WheelMouse project, whose WheelMouse.app scrolls with it on
+both systems (0.4 or later for OPENSTEP). Install this driver first: WheelMouse's installer then
+leaves out its own SunWheelMouse, which wants `/dev/wheel` as well.
 
 ## Limits
 
